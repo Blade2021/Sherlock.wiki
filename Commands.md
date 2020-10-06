@@ -20,3 +20,9 @@ Timed events pretty much speak for themselves.  If you want to mute/ban someone 
 Infractions are like keeping track of penalties against bad users.  An admin can flag a user with an infraction for being disrespectful which then other admins can check later if the user is causing more trouble. 
 
 **!infract @user Being disrespectful**  
+
+# Language Filtering
+The language filtering option of the bot allows admins to set/remove words that will trigger a warning to a user in chat when the word is used.  After the warning is sent, the user will have 60 seconds to edit the inappropriate language out of the message or it will be deleted automatically.
+**!lfadd**
+**!lfremove**
+**!lflist**
