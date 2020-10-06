@@ -22,7 +22,7 @@ Infractions are like keeping track of penalties against bad users.  An admin can
 **!infract @user Being disrespectful**  
 
 # Language Filtering
-The language filtering option of the bot allows admins to set/remove words that will trigger a warning to a user in chat when the word is used.  After the warning is sent, the user will have 60 seconds to edit the inappropriate language out of the message or it will be deleted automatically.
-**!lfadd**
-**!lfremove**
-**!lflist**
+The language filtering option of the bot allows admins to set/remove words that will trigger a warning to a user in chat when the word is used.  After the warning is sent, the user will have 60 seconds to edit the inappropriate language out of the message or it will be deleted automatically.  
+**!lfadd**  
+**!lfremove**  
+**!lflist**  
