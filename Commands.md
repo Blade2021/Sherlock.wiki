@@ -1,8 +1,16 @@
+# Log Channel
+The log channel is an essential part of Sherlock as this defines the channel that Sherlock will notify and log events.  By default this is set to null, Please set the channel id by mentioning it or using the ID of the channel.
+
+**!logChannel**  - This will display the current channel id if available.  
+**!logChannel #Example**  
+**!logChannel 4235666234242131312**  
+
 # Assignable Roles
 Assignable roles allow you to create a trigger that will toggle a role to a user when triggered.  Example: I want to create a role called Smarties that will get applied when people type "!school".  This is easily done by assigning "school" to the Smarties's role ID.
 
 Syntax Example:  
-**!assign School 386701951662030858**
+**!assign School 386701951662030858**  
+**!resign School** - This will remove the role from the assignable roles  
 
 # Muting
 By default, when Sherlock is brought into a server, it automatically creates a special role called Mute.  This role is then applied to all channels (voice and text) to disallow a user to type, or speak in these channels.  This allows you to mute a user, removing their ability to type/speak in a channel without hindering their reading ability.  Sherlock is autonomous as it applies this role to all new channels and categories that are made.  No need to worry if your junior admin applied the mute role correctly to a new channel.
@@ -25,4 +33,12 @@ Infractions are like keeping track of penalties against bad users.  An admin can
 The language filtering option of the bot allows admins to set/remove words that will trigger a warning to a user in chat when the word is used.  After the warning is sent, the user will have 60 seconds to edit the inappropriate language out of the message or it will be deleted automatically.  
 **!lfadd**  
 **!lfremove**  
-**!lflist**  
+**!lflist** 
+
+# Channel Cooldown Features
+The channel cooldown option allows you to autonomously remove the ability to write in a channel for all roles.  (Excluding Admin Roles) This is most useful when a conversation has become heated in a discord channel and the easiest way to defuse the situation is to have everyone focus on other things for a bit.
+
+**!cooldown** - Enables the cooldown  
+**!cooldown reset** - Resets the cooldown
+
+**All write permissions that are changed while a channel is on cooldown will be overwritten when the cooldown is reset!**
