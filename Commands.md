@@ -42,3 +42,9 @@ The channel cooldown option allows you to autonomously remove the ability to wri
 **!cooldown reset** - Resets the cooldown
 
 **All write permissions that are changed while a channel is on cooldown will be overwritten when the cooldown is reset!**
+
+# Embed Filtering
+The embed filter allows a limit of embeds per x amount of messages in a channel.  This is helpful to keep less gif walls and more conversation going.  Use the commands below to get/set the embed filter.  
+
+**!embedFilter** - Get the current filter level  
+**!embedFilter [1-3]** - Set the Filter level
