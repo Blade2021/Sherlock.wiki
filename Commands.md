@@ -1,9 +1,17 @@
+## By default, Sherlock's Prefix is set to !
+**Please use the appropriate channel below to change it.**
+
 # Log Channel
 The log channel is an essential part of Sherlock as this defines the channel that Sherlock will notify and log events.  By default this is set to null, Please set the channel id by mentioning it or using the ID of the channel.
 
 **!logChannel**  - This will display the current channel id if available.  
 **!logChannel #Example**  
 **!logChannel 4235666234242131312**  
+
+# Prefix Change
+Change the prefix to anything you wish.  **Spaces are not accepted.**  
+**!setPrefix &** - This will change the bot's prefix to &  
+
 
 # Assignable Roles
 Assignable roles allow you to create a trigger that will toggle a role to a user when triggered.  Example: I want to create a role called Smarties that will get applied when people type "!school".  This is easily done by assigning "school" to the Smarties's role ID.
