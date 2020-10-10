@@ -42,3 +42,5 @@ Finally the embed Filter level is the last configuration settings.  This setting
 
 
 All done 🥇 
+
+_Please remember to issue a github issue for all feature requests and bug reports.  - Blade2021_
