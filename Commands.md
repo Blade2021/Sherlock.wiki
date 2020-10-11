@@ -56,3 +56,11 @@ The embed filter allows a limit of embeds per x amount of messages in a channel.
 
 **!embedFilter** - Get the current filter level  
 **!embedFilter [1-3]** - Set the Filter level
+
+# Welcome Messages
+Sherlock supports sending welcome messages to users upon joining your server in either a designated welcome channel on the server or through direct messages directly to the user.  To help prevent spam, it also supports an automatic deletion after a definable time period. 
+
+**!welcomeMessage** [message] - Set the welcome message to be sent.  
+**!welcomeMethod [0-2]** - Set the method to use when welcoming.  0 - Disabled, 1 - Guild Server, 2 - Direct messages  
+**!welcomeChannel** [ChannelID] - Set the welcome channel if you do not want to use the guild server default channel.  
+**!welcomeTimeout** [Integer] - Set the amount of seconds to wait before the welcome message is deleted.
