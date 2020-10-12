@@ -7,7 +7,7 @@ Without Admin Permission: [BoT Invite Link](https://discord.com/api/oauth2/autho
 There are a few commands to get the BoT configured for your server.  
 
 ### 1. Set your prefix. 
-You can set your prefix using the !setPrefix command.  This can be anything you wish, excluding SPACES!  
+You can set your prefix using the !setPrefix command.  This can be anything you wish, **excluding SPACES**!  
 
     !setPrefix &
 
