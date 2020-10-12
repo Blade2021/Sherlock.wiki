@@ -35,7 +35,8 @@ Alternatively, To remove a blacklisted word(s), Use the command
 _lfAdd stands for Language Filter Add, and lfRemove stands for Language Filter Remove_
 
 ### 4. Setting Embed Filter Level
-Finally the embed Filter level is the last configuration settings.  This setting allows Sherlock to monitor the amount of messages to know if it should surpress an embed or not.  If set to 1, it will check the last 10 messages when an embed is pasted, if more then 2 messages within the 10 message queue already have embeds (excluding bots), it will automatically suppress the new embedded message. This value can be set from 0 to 3.  
+
+The embed Filter level is the last configuration settings.  This setting allows Sherlock to monitor the amount of messages to know if it should surpress an embed or not.  If set to 1, it will check the last 10 messages when an embed is pasted, if more then 2 messages within the 10 message queue already have embeds (excluding bots), it will automatically suppress the new embedded message. This value can be set from 0 to 3.  
 
     0 - Disabling the filter, 1 - 10 message queue, 2 - 20 message queue, 3 - 30 message queue.   
     !embedFilter 0
@@ -58,6 +59,26 @@ Finally we set our timeout to 60 seconds,
     !welcomeTimeout [Integer] - Set the amount of seconds to wait before the welcome message is deleted.
 
 
+### 6. Moderator Roles (OPTIONAL)
+# MOD ROLES
+Sherlock supports customizable mod roles.  This allows you to designate what roles will have access to any assortment of commands as you wish.  We do this using the binary system.  
+
+Mute - 1  
+Infraction System - 2  
+Channel Cooldown - 4  
+
+To give a mod access to mute and cooldown but not infractions, you would set your value to 5.  
+To give them only access to mute, you would set your value to 1.  
+To set your permissions to all, you would set it to 7.  
+
+**You are simply going to take the sum of all permissions you want to give to a role.**  
+
+    !addModRole [Role ID] [Permission Value] - Designate a new role as a mod role with permissions.  
+    !removeModRole [Role ID] - Remove a mod role.  
+    !updateModRole [Role ID] [Permission Value] - Update an existing mod role  
+    !getModRoles - Get a list of current mod roles.  
+
+### Currently ALL guild settings are still restricted to administrators only!
 
 
 ## All done 🥇 
