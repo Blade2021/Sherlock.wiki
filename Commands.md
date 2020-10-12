@@ -69,3 +69,23 @@ Sherlock supports sending welcome messages to users upon joining your server in 
 **!welcomeMethod [0-2]** - Set the method to use when welcoming.  0 - Disabled, 1 - Guild Server, 2 - Direct messages  
 **!welcomeChannel** [ChannelID] - Set the welcome channel if you do not want to use the guild server default channel.  
 **!welcomeTimeout** [Integer] - Set the amount of seconds to wait before the welcome message is deleted.
+
+# MOD ROLES
+Sherlock supports customizable mod roles.  This allows you to designate what roles will have access to any assortment of commands as you wish.  We do this using the binary system.  
+
+Mute - 1  
+Infraction System - 2  
+Channel Cooldown - 4  
+
+To give a mod access to mute and cooldown but not infractions, you would set your value to 5.  
+To give them only access to mute, you would set your value to 1.  
+To set your permissions to all, you would set it to 7.  
+
+**You are simply going to take the sum of all permissions you want to give to a role.**  
+
+**!addModRole** [Role ID] [Permission Value] - Designate a new role as a mod role with permissions.  
+**!removeModRole** [Role ID] - Remove a mod role.  
+**!updateModRole** [Role ID] [Permission Value] - Update an existing mod role  
+**!getModRoles** - Get a list of current mod roles.  
+
+### Currently ALL guild settings are still restricted to administrators only!
