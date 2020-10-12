@@ -57,6 +57,10 @@ The embed filter allows a limit of embeds per x amount of messages in a channel.
 **!embedFilter** - Get the current filter level  
 **!embedFilter [1-3]** - Set the Filter level
 
+Level 1    Allow 2 Embeds per 10 messages  
+Level 2    Allow 2 Embeds per 20 messages  
+Level 3    Allow 2 Embeds per 30 messages  
+
 # Welcome Messages
 Sherlock supports sending welcome messages to users upon joining your server in either a designated welcome channel on the server or through direct messages directly to the user.  To help prevent spam, it also supports an automatic deletion after a definable time period. 
 
