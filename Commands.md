@@ -54,12 +54,13 @@ The channel cooldown option allows you to autonomously remove the ability to wri
 # Embed Filtering
 The embed filter allows a limit of embeds per x amount of messages in a channel.  This is helpful to keep less gif walls and more conversation going.  Use the commands below to get/set the embed filter.  
 
-**!embedFilter** - Get the current filter level  
-**!embedFilter [1-3]** - Set the Filter level
+Level 0  | Disabled  
+Level 1  | Allow 2 Embeds per 10 messages  
+Level 2  | Allow 2 Embeds per 20 messages  
+Level 3  | Allow 2 Embeds per 30 messages  
 
-Level 1    Allow 2 Embeds per 10 messages  
-Level 2    Allow 2 Embeds per 20 messages  
-Level 3    Allow 2 Embeds per 30 messages  
+**!embedFilter** - Get the current filter level  
+**!embedFilter [0-3]** - Set the Filter level  
 
 # Welcome Messages
 Sherlock supports sending welcome messages to users upon joining your server in either a designated welcome channel on the server or through direct messages directly to the user.  To help prevent spam, it also supports an automatic deletion after a definable time period. 
