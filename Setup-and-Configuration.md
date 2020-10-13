@@ -60,7 +60,6 @@ Finally we set our timeout to 60 seconds,
 
 
 ### 6. Moderator Roles (OPTIONAL)
-# MOD ROLES
 Sherlock supports customizable mod roles.  This allows you to designate what roles will have access to any assortment of commands as you wish.  We do this using the binary system.  
 
 Mute - 1  
