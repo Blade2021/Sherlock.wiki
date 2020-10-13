@@ -24,7 +24,7 @@ Syntax Example:
 
 	!addSelfRole School 386701951662030858  
 	!removeSelfRole School - This will remove the role from the assignable roles 
-        !getSelfRoles - Get a list of self assignable roles.
+	!getSelfRoles - Get a list of self assignable roles.
 
 ### Language Filtering
 The language filtering option of the bot allows admins to set/remove words that will trigger a warning to a user in chat when the word is used.  After the warning is sent, the user will have 60 seconds to edit the inappropriate language out of the message or it will be deleted automatically.  
