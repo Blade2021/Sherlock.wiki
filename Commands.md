@@ -17,13 +17,14 @@ Change the prefix to anything you wish.  **Spaces are not accepted.**
 	!setPrefix & - This will change the bot's prefix to &  
 
 
-### Assignable Roles
-Assignable roles allow you to create a trigger that will toggle a role to a user when triggered.  Example: I want to create a role called Smarties that will get applied when people type "!school".  This is easily done by assigning "school" to the Smarties's role ID.
+### Self Roles
+Self roles allow you to create a trigger that will toggle a role for a user when they use your trigger.  Example: I want to create a role called Smarties that will get applied when people type "!school".  This is easily done by assigning "school" to the Smarties's role ID.
 
 Syntax Example:  
 
-	!assign School 386701951662030858  
-	!resign School - This will remove the role from the assignable roles  
+	!addSelfRole School 386701951662030858  
+	!removeSelfRole School - This will remove the role from the assignable roles 
+        !getSelfRoles - Get a list of self assignable roles.
 
 ### Language Filtering
 The language filtering option of the bot allows admins to set/remove words that will trigger a warning to a user in chat when the word is used.  After the warning is sent, the user will have 60 seconds to edit the inappropriate language out of the message or it will be deleted automatically.  
