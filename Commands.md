@@ -47,13 +47,19 @@ Level 3  | Allow 2 Embeds per 30 messages
 ### Welcome Messages
 Sherlock supports sending welcome messages to users upon joining your server in either a designated welcome channel on the server or through direct messages directly to the user.  To help prevent spam, it also supports an automatic deletion after a definable time period. 
 
+### REGEX is also supported for welcome messages:  
+**{user.name}** will be replaced by the User's effective name  
+**{user.mention}** will be replaced by mentioning the user.  
+**{guild.name}** will be replaced by the guild's name.  
+
 	!welcomeMessage [message] - Set the welcome message to be sent.  
 	!welcomeMethod [0-2] - Set the method to use when welcoming.  0 - Disabled, 1 - Guild Server, 2 - Direct messages  
 	!welcomeChannel [ChannelID] - Set the welcome channel if you do not want to use the guild server default channel.  
 	!welcomeTimeout [Integer] - Set the amount of seconds to wait before the welcome message is deleted.
 
 ### Moderator Role Assignment
-Sherlock supports customizable mod roles.  This allows you to designate what roles will have access to any assortment of commands as you wish.  We do this using the binary system.  
+Sherlock supports customizable mod roles.  This allows you to designate what roles will have access to any assortment of commands as you wish.  This 
+ is made possible using the binary system.  
 
 Mute - **1**  _(Both mute and unmute)_  
 Infraction System - **2**  _(Submit infractions and get infraction list)_  
@@ -82,6 +88,7 @@ The exception list is a option to disable a monitor/filter for a particular chan
 ***
 
 # MODERATION COMMANDS
+By default all of these commands are set to server administrators only.  The commands below CAN be allowed to any role you define using the permission system above.
 
 ### Muting
 By default, when Sherlock is brought into a server, it automatically creates a special role called Mute.  This role is then applied to all channels (voice and text) to disallow a user to type, or speak in these channels.  This allows you to mute a user, removing their ability to type/speak in a channel without hindering their reading ability.  Sherlock is autonomous as it applies this role to all new channels and categories that are made.  No need to worry if your junior admin applied the mute role correctly to a new channel.
