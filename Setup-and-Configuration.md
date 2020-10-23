@@ -1,5 +1,5 @@
 # Inviting the BoT
-**Currently, We only test commands and functions with Admin Permission enabled on the BoT.** Using the BoT without admin permissions may give different results.  All bugs should be reported accordingly here on github.  
+All bugs should be reported accordingly here on github.  
 With Admin Permission: [BoT Invite Link](https://discord.com/api/oauth2/authorize?client_id=758855978853859340&permissions=8&scope=bot)  
 Without Admin Permission: [BoT Invite Link](https://discord.com/api/oauth2/authorize?client_id=758855978853859340&permissions=2111831159&scope=bot)  
 
