@@ -65,6 +65,7 @@ Sherlock supports customizable mod roles.  This allows you to designate what rol
 Mute - 1  
 Infraction System - 2  
 Channel Cooldown - 4  
+Archive/Retrieve Channel - 8  
 
 To give a mod access to mute and cooldown but not infractions, you would set your value to 5.  
 To give them only access to mute, you would set your value to 1.  
@@ -77,8 +78,16 @@ To set your permissions to all, you would set it to 7.
     !updateModRole [Role ID] [Permission Value] - Update an existing mod role  
     !getModRoles - Get a list of current mod roles.  
 
-### Currently ALL guild settings are still restricted to administrators only!
+### 7. Channel Archive Category (Optional)
+Channel archiving can be done on the fly with Sherlock.  Simply set the category using the ID or Name then use the appropriate commands to send channel(s) to or from the archive category.
 
+    !setArchiveCat [Category ID] - Designate a category as the archive category for storing stale channels.
+    !setARchiveCat [Category Name] - Designate a archive category using the category's name.
+    !archiveChannel [Mentioned Channel(s)] - Put a channel into the archive category.
+    !retrieveChannel [Mentioned Channel(s)] - Pull a channel from the archive and place back into original category if available.
+
+
+### Currently ALL guild settings are still restricted to administrators only!
 
 ## All done 🥇 
 
