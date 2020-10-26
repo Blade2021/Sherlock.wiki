@@ -91,7 +91,7 @@ Setting an archive category allows you to move channels to and from the archive 
 
 	!setArchiveCategory [Category ID] - Set the archive category.
 	!setArchiveCategory [Category Name] - Set the archive category using its name.  
-                                         This method will take the first one found if multiple categories are found with the same name.
+                         This method will take the first one found if multiple categories are found with the same name.
 
 	!archiveChannel [#MentionedChannels] - Sends mentioned channels to the archive category
 	!returnChannel [#MentionedChannels] - Returns a channel from the archive category back to the original category.
