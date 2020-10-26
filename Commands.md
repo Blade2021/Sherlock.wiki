@@ -85,6 +85,18 @@ The exception list is a option to disable a monitor/filter for a particular chan
 	!removeException [ChannelID] - Removes a channel from the exception list.
 	!getExceptions - Get a list of all exceptions
 
+
+### Archive Category
+Setting an archive category allows you to move channels to and from the archive category fluently.  Sherlock will lock the channel so that no more messages can be written in the channel, then restore permissions if the channel is returned.
+
+	!setArchiveCategory [Category ID] - Set the archive category.
+	!setArchiveCategory [Category Name] - Set the archive category using its name.  
+                                         This method will take the first one found if multiple categories are found with the same name.
+
+	!archiveChannel [#MentionedChannels] - Sends mentioned channels to the archive category
+	!returnChannel [#MentionedChannels] - Returns a channel from the archive category back to the original category.
+
+
 ***
 
 # MODERATION COMMANDS
