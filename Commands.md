@@ -97,6 +97,12 @@ Setting an archive category allows you to move channels to and from the archive 
 	!returnChannel [#MentionedChannels] - Returns a channel from the archive category back to the original category.
 
 
+### Leave
+If you would like Sherlock to leave your guild, just type the command below.  All guild related data will be removed upon leaving so please take this into consideration.  
+
+	!leave
+
+
 ***
 
 # MODERATION COMMANDS
