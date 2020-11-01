@@ -11,4 +11,4 @@ This happens when Sherlock is expecting a number either integer or long, but fou
 You are trying to add a role that does not exist.  
 
 ### Role Assignment Deleted
-You deleted a role that had assignments to it.
+You deleted a role that had assignments to it.  For instance, if you have a role ( Shark ) that is attached to the command ( !jaws ).  When you delete the role ( Shark ), Sherlock will automatically remove the command ( !jaws ) **IF** it is not used for other roles.
