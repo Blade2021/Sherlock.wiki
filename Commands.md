@@ -11,7 +11,7 @@ The log channel is an essential part of Sherlock as this defines the channel tha
 	!logChannel #Example  
 	!logChannel 4235666234242131312**  
 
-### Prefix Change
+### Prefix Change - Default !
 Change the prefix to anything you wish.  **Spaces are not accepted.**  
 
 	!setPrefix & - This will change the bot's prefix to &  
@@ -33,7 +33,7 @@ The language filtering option of the bot allows admins to set/remove words that 
 	!lfremove  
 	!lflist 
 
-### Embed Filtering
+### Embed Filtering - Default 0
 The embed filter allows a limit of embeds per x amount of messages in a channel.  This is helpful to keep less gif walls and more conversation going.  Use the commands below to get/set the embed filter.  
 
 Level 0  | Disabled  
@@ -64,6 +64,8 @@ Sherlock supports customizable mod roles.  This allows you to designate what rol
 Mute - **1**  _(Both mute and unmute)_  
 Infraction System - **2**  _(Submit infractions and get infraction list)_  
 Channel Cooldown - **4**  _(Place a channel on cooldown)_  
+Archive/Retrieve Channel - **8**  _(Push a channel to the designated archive category)_  
+
 
 To give a mod access to mute and cooldown but not infractions, you would set your value to 5.  
 To give them only access to mute, you would set your value to 1.  
