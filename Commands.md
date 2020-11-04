@@ -1,3 +1,7 @@
+# Shortcuts:
+[Moderator Commands](https://github.com/Blade2021/Sherlock/wiki/Commands#moderation-commands)
+[Public Commands](https://github.com/Blade2021/Sherlock/wiki/Commands#public-commands)
+
 ## By default, Sherlock's Prefix is set to !
 **Please use the appropriate command below to change it.**
 
