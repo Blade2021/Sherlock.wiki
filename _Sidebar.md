@@ -2,7 +2,7 @@
 [Setup and configuration](https://github.com/Blade2021/Sherlock/wiki/Setup-and-Configuration)  
 
 ## Errors
-[Error Page](https://github.com/Blade2021/Sherlock/wiki/Setup-and-Configuration)
+[Error Page](https://github.com/Blade2021/Sherlock/wiki/Errors)
 
 ## Command Index:
 [Guild Settings](https://github.com/Blade2021/Sherlock/wiki/Commands#guild-settings)  
