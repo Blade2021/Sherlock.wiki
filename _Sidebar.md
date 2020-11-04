@@ -1,3 +1,9 @@
+## Setup and Configuration
+[Setup and configuration](https://github.com/Blade2021/Sherlock/wiki/Setup-and-Configuration)  
+
+## Errors
+[Error Page](https://github.com/Blade2021/Sherlock/wiki/Setup-and-Configuration)
+
 ## Command Index:
 [Guild Settings](https://github.com/Blade2021/Sherlock/wiki/Commands#guild-settings)  
 1. [Log Channel](https://github.com/Blade2021/Sherlock/wiki/Commands#log-channel)  
