@@ -134,3 +134,7 @@ The channel cooldown option allows you to autonomously remove the ability to wri
 	!cooldown reset - Resets the cooldown
 
 **All write permissions that are changed while a channel is on cooldown will be overwritten when the cooldown is reset!**
+
+# Public Commands
+
+	!settings - get a link to this wiki page 
