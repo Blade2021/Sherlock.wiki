@@ -158,4 +158,8 @@ The channel cooldown option allows you to autonomously remove the ability to wri
 
 # Public Commands
 
-	!settings - get a link to this wiki page 
+	!settings - get a link to this wiki page  
+	!commands - get a link to this wiki page  
+	!topic - Post the channel's topic into chat.  
+	!info - Get a brief amount of info about the BoT.  
+	!ginfo - Get a brief amount of info about the Guild.  
