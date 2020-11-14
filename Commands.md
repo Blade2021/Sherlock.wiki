@@ -16,7 +16,7 @@
 1. [Timed events](https://github.com/Blade2021/Sherlock/wiki/Commands#timed-events)  
 1. [Infractions](https://github.com/Blade2021/Sherlock/wiki/Commands#infractions)  
 1. [Channel Cooldowns](https://github.com/Blade2021/Sherlock/wiki/Commands#channel-cooldown-features)  
-1. [Auto Roles](https://github.com/Blade2021/Sherlock/wiki/Commands/_edit#auto-roles)  
+1. [Auto Roles](https://github.com/Blade2021/Sherlock/wiki/Commands/#auto-roles)  
 
 [Public Commands](https://github.com/Blade2021/Sherlock/wiki/Commands#public-commands)
 
