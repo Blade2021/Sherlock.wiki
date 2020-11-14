@@ -30,7 +30,7 @@
 The log channel is an essential part of Sherlock as this defines the channel that Sherlock will notify and log events.  By default this is set to null, Please set the channel id by mentioning it or using the ID of the channel.
 
 It helps you get notifications like this:  
-![Log Channel Example](https://imgur.com/55Bnfvg)
+![Log Channel Example](https://i.imgur.com/55Bnfvg.png)
 
 	!logChannel  - This will display the current channel id if available.  
 	!logChannel #Example  
