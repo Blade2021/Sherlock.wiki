@@ -16,6 +16,7 @@
 1. [Timed events](https://github.com/Blade2021/Sherlock/wiki/Commands#timed-events)  
 1. [Infractions](https://github.com/Blade2021/Sherlock/wiki/Commands#infractions)  
 1. [Channel Cooldowns](https://github.com/Blade2021/Sherlock/wiki/Commands#channel-cooldown-features)  
+1. [Auto Roles](https://github.com/Blade2021/Sherlock/wiki/Commands/_edit#auto-roles)  
 
 [Public Commands](https://github.com/Blade2021/Sherlock/wiki/Commands#public-commands)
 
@@ -147,6 +148,9 @@ Timed events pretty much speak for themselves.  If you want to mute/ban someone 
 Infractions are like keeping track of penalties against bad users.  An admin can flag a user with an infraction for being disrespectful which then other admins can check later if the user is causing more trouble. 
 
 	!infract @user Being disrespectful  
+	!infract DUID Being disrespectful  
+	!lookup @user 
+	!lookup DUID 
 
 ### Channel Cooldown Features
 The channel cooldown option allows you to autonomously remove the ability to write in a channel for all roles.  (Excluding Admin Roles) This is most useful when a conversation has become heated in a discord channel and the easiest way to defuse the situation is to have everyone focus on other things for a bit.
@@ -155,6 +159,13 @@ The channel cooldown option allows you to autonomously remove the ability to wri
 	!cooldown reset - Resets the cooldown
 
 **All write permissions that are changed while a channel is on cooldown will be overwritten when the cooldown is reset!**
+
+### Auto Roles
+Auto roles are roles that are given to a user automatically when they join a server.  All members that are currently in the server before Sherlock joined will be ignored.
+
+	!addAutoRole RoleID  
+	!removeAutoRole RoleID  
+	!getAutoRoles  
 
 # Public Commands
 
