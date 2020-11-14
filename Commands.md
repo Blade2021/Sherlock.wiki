@@ -75,7 +75,7 @@ Sherlock supports sending welcome messages to users upon joining your server in 
 
 	!welcomeMessage [message] - Set the welcome message to be sent.  
 	!welcomeMethod [0-2] - Set the method to use when welcoming.  0 - Disabled, 1 - Guild Server, 2 - Direct messages  
-	!welcomeChannel [ChannelID] - Set the welcome channel if you do not want to use the guild server default channel.  
+	!welcomeChannelID [ChannelID] - Set the welcome channel if you do not want to use the guild server default channel.  
 	!welcomeTimeout [Integer] - Set the amount of seconds to wait before the welcome message is deleted.
 
 ### Moderator Role Assignment
