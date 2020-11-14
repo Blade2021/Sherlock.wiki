@@ -87,6 +87,7 @@ Mute - **1**  _(Both mute and unmute)_
 Infraction System - **2**  _(Submit infractions and get infraction list)_  
 Channel Cooldown - **4**  _(Place a channel on cooldown)_  
 Archive/Retrieve Channel - **8**  _(Push a channel to the designated archive category)_  
+Auto Roles - **32**  _(Set a role that is given to a user when they first join)_  
 
 
 To give a mod access to mute and cooldown but not infractions, you would set your value to 5.  
@@ -133,6 +134,7 @@ If you would like Sherlock to leave your guild, just type the command below.  Al
 By default all of these commands are set to server administrators only.  The commands below CAN be allowed to any role you define using the permission system above.
 
 ### Muting
+**Permission: 1**  
 By default, when Sherlock is brought into a server, it automatically creates a special role called Mute.  This role is then applied to all channels (voice and text) to disallow a user to type, or speak in these channels.  This allows you to mute a user, removing their ability to type/speak in a channel without hindering their reading ability.  Sherlock is autonomous as it applies this role to all new channels and categories that are made.  No need to worry if your junior admin applied the mute role correctly to a new channel.
 
 	!mute @name  
@@ -145,6 +147,7 @@ Timed events pretty much speak for themselves.  If you want to mute/ban someone 
 	!mute 386701951662030858 -t 20m  
 
 ### Infractions
+**Permission: 2**  
 Infractions are like keeping track of penalties against bad users.  An admin can flag a user with an infraction for being disrespectful which then other admins can check later if the user is causing more trouble. 
 
 	!infract @user Being disrespectful  
@@ -153,6 +156,7 @@ Infractions are like keeping track of penalties against bad users.  An admin can
 	!lookup DUID 
 
 ### Channel Cooldown Features
+**Permission: 4**  
 The channel cooldown option allows you to autonomously remove the ability to write in a channel for all roles.  (Excluding Admin Roles) This is most useful when a conversation has become heated in a discord channel and the easiest way to defuse the situation is to have everyone focus on other things for a bit.
 
 	!cooldown - Enables the cooldown  
@@ -161,6 +165,7 @@ The channel cooldown option allows you to autonomously remove the ability to wri
 **All write permissions that are changed while a channel is on cooldown will be overwritten when the cooldown is reset!**
 
 ### Auto Roles
+**Permission: 32**  
 Auto roles are roles that are given to a user automatically when they join a server.  All members that are currently in the server before Sherlock joined will be ignored.
 
 	!addAutoRole RoleID  
