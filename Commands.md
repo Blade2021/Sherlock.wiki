@@ -1,5 +1,6 @@
+# This page is being updated!  Please be patient as we update for the latest changes (Sherlock v2)  
+
 ## Command Index:
-[Guild Settings](https://github.com/Blade2021/Sherlock/wiki/Commands#guild-settings)  
 1. [Log Channel](https://github.com/Blade2021/Sherlock/wiki/Commands#log-channel)  
 1. [Change prefix](https://github.com/Blade2021/Sherlock/wiki/Commands#prefix-change---default-)  
 1. [Self Roles](https://github.com/Blade2021/Sherlock/wiki/Commands#self-roles)  
