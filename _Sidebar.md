@@ -5,7 +5,6 @@
 [Error Page](https://github.com/Blade2021/Sherlock/wiki/Errors)
 
 ## Command Index:
-[Guild Settings](https://github.com/Blade2021/Sherlock/wiki/Commands#guild-settings)  
 1. [Log Channel](https://github.com/Blade2021/Sherlock/wiki/Commands#log-channel)  
 1. [Change prefix](https://github.com/Blade2021/Sherlock/wiki/Commands#prefix-change---default-)  
 1. [Self Roles](https://github.com/Blade2021/Sherlock/wiki/Commands#self-roles)  
